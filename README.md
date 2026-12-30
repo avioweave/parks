@@ -88,6 +88,18 @@ and facility structures. This repo will support the pedestrian bridge type the p
 conservatory building is left for a dedicated issue/repo decision once Lewis weighs in. See
 [avioweave/avioweave](https://github.com/avioweave/avioweave) ROADMAP.md for the tracked note.
 
+## Building geometry: use avioweave-buildings for the gate house
+
+[avioweave/avioweave-buildings](https://git.lewismoten.com/lewismoten/avioweave-buildings) (private Forgejo
+repo; not yet on GitHub) is the parametric building generator already used by AvioWeave Sim. It now has a
+`gatehouse` catalog type purpose-built for this repo's "gate houses — park entrance control points" item
+above: a small walk-up booth with a glazed ticket window and a striped boom gate, deliberately *not* a
+scaled-down copy of any of its other building types. **Generate park entrance booths from that `gatehouse`
+type rather than building parallel entrance-booth geometry here.**
+
+This does not cover the fire watch/lookout tower (a freestanding lookout structure, not a gated booth) —
+that stays in scope here as its own item.
+
 ## Not in scope here
 - Watercraft (canoes/kayaks/small boats) — [avioweave/watercraft](https://github.com/avioweave/watercraft)
 - Cars/trucks — [avioweave/automobiles](https://github.com/avioweave/automobiles)
