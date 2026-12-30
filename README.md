@@ -2,6 +2,9 @@
 
 # AvioWeave Parks
 
+<img src="icon.svg" width="72" height="72" alt="icon" align="right">
+
+
 Parks & recreation infrastructure for browser flight sims and the county sim: camping and campground
 buildings, trail systems and waymarking, play and sport facilities, water-recreation features, and
 pedestrian bridges. Part of the [AvioWeave](https://github.com/avioweave) family. All AvioWeave
