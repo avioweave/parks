@@ -31,7 +31,53 @@ Watercraft and automobiles are split into their own repos ([avioweave/watercraft
 aircraft (Hangar) and rail (Railroad), not parks facilities. Everything else in the quote above lives
 here.
 
-## What's in scope
+## Scope v1 (what's actually built)
+
+The Vision section below covers everything Lewis listed; this repo ships a real, tested, demoable
+slice first rather than a thin, unfinished pass over the whole list. **v1 is five distinct prop/
+structure types:**
+
+1. **Wooden-era playground equipment** (`playground_wood`) — post-and-platform timber tower, tunnel,
+   slide, railings and a swing set, citing Fantasyland Playground's era and general form (see below).
+2. **Splashpad** (`splashpad`) — poured concrete pad, scattered ground jets, a goal-post-style spray
+   arch, and a drain apron.
+3. **Picnic shelter / pavilion** (`picnic_shelter`) — open-sided gable-roofed pavilion on posts, over
+   a picnic table.
+4. **Fire watch / lookout tower** (`fire_lookout_tower`) — raked legs with cross-bracing, a switchback
+   stair, and an enclosed observation cab under a pyramidal roof.
+5. **Pool with lifeguard equipment** (`pool`) — in-ground rectangular pool with coping, deck, perimeter
+   safety fence, and a raised lifeguard chair.
+
+Everything else under "What's in scope" below (camping/cabins, trails and A.T. waymarking, courts and
+fields, pedestrian bridges, gate houses, benches, etc.) is real, intentional future scope for this
+repo — it is documented so nothing gets guessed at or dropped, but it isn't built yet. Picking it up
+is a straightforward repeat of this same pattern (a builder file per type, a catalog entry, tests,
+a demo view) rather than a redesign.
+
+**Live demo:** https://avioweave.github.io/parks/ — one prop at a time, or all five side by side.
+
+## Using the library
+
+```js
+import { generateProp, propStats, TYPE_KEYS, CATALOG } from '@lewismoten/avioweave-parks';
+
+const group = generateProp({ type: 'playground_wood', seed: 7 }); // a THREE.Group
+const stats = propStats(group); // { triangles, finite, size, min, max }
+```
+
+`generateProp({ type, size, seed })` is deterministic: the same `type` + `size` + `seed` always
+produces byte-identical geometry. `type` accepts the catalog keys above or common aliases
+(`normalizeType('fantasyland')` → `'playground_wood'`, `normalizeType('pavilion')` → `'picnic_shelter'`,
+etc. — see `src/catalog.js`).
+
+### Development
+```
+npm install
+npm test            # node --test test/*.test.mjs -- determinism, finite geometry, triangle budgets
+npm run test:browser  # headless Playwright screenshots + console-error check of docs/
+```
+
+## What's in scope (full Vision, not all built yet -- see "Scope v1" above)
 
 ### Camping & campground infrastructure
 - Campsites, cabins, campground road loops, fire rings, bear boxes

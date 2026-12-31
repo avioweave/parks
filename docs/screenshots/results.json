@@ -1,0 +1,151 @@
+{
+ "gpu": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+ "shots": [
+  {
+   "name": "type-playground_wood",
+   "file": "docs/screenshots/type-playground_wood.png",
+   "colors": 115,
+   "info": {
+    "triangles": 732,
+    "calls": 65
+   }
+  },
+  {
+   "name": "type-splashpad",
+   "file": "docs/screenshots/type-splashpad.png",
+   "colors": 57,
+   "info": {
+    "triangles": 808,
+    "calls": 47
+   }
+  },
+  {
+   "name": "type-picnic_shelter",
+   "file": "docs/screenshots/type-picnic_shelter.png",
+   "colors": 67,
+   "info": {
+    "triangles": 304,
+    "calls": 33
+   }
+  },
+  {
+   "name": "type-fire_lookout_tower",
+   "file": "docs/screenshots/type-fire_lookout_tower.png",
+   "colors": 89,
+   "info": {
+    "triangles": 820,
+    "calls": 93
+   }
+  },
+  {
+   "name": "type-pool",
+   "file": "docs/screenshots/type-pool.png",
+   "colors": 60,
+   "info": {
+    "triangles": 1028,
+    "calls": 111
+   }
+  },
+  {
+   "name": "catalog",
+   "file": "docs/screenshots/catalog.png",
+   "colors": 84,
+   "info": {
+    "triangles": 3692,
+    "calls": 301
+   }
+  },
+  {
+   "name": "seedvar-playground_wood",
+   "file": "docs/screenshots/seedvar-playground_wood.png",
+   "colors": 109,
+   "info": {
+    "triangles": 732,
+    "calls": 65
+   }
+  },
+  {
+   "name": "seedvar-splashpad",
+   "file": "docs/screenshots/seedvar-splashpad.png",
+   "colors": 63,
+   "info": {
+    "triangles": 808,
+    "calls": 47
+   }
+  },
+  {
+   "name": "seedvar-picnic_shelter",
+   "file": "docs/screenshots/seedvar-picnic_shelter.png",
+   "colors": 73,
+   "info": {
+    "triangles": 304,
+    "calls": 33
+   }
+  },
+  {
+   "name": "seedvar-fire_lookout_tower",
+   "file": "docs/screenshots/seedvar-fire_lookout_tower.png",
+   "colors": 99,
+   "info": {
+    "triangles": 784,
+    "calls": 87
+   }
+  },
+  {
+   "name": "seedvar-pool",
+   "file": "docs/screenshots/seedvar-pool.png",
+   "colors": 58,
+   "info": {
+    "triangles": 1028,
+    "calls": 111
+   }
+  }
+ ],
+ "checks": [
+  {
+   "name": "type-playground_wood",
+   "ok": true
+  },
+  {
+   "name": "type-splashpad",
+   "ok": true
+  },
+  {
+   "name": "type-picnic_shelter",
+   "ok": true
+  },
+  {
+   "name": "type-fire_lookout_tower",
+   "ok": true
+  },
+  {
+   "name": "type-pool",
+   "ok": true
+  },
+  {
+   "name": "catalog",
+   "ok": true
+  },
+  {
+   "name": "seedvar-playground_wood",
+   "ok": true
+  },
+  {
+   "name": "seedvar-splashpad",
+   "ok": true
+  },
+  {
+   "name": "seedvar-picnic_shelter",
+   "ok": true
+  },
+  {
+   "name": "seedvar-fire_lookout_tower",
+   "ok": true
+  },
+  {
+   "name": "seedvar-pool",
+   "ok": true
+  }
+ ],
+ "errors": []
+}

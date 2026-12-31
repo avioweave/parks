@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AvioWeave Parks demo</title>
+<meta name="description" content="Procedural three.js park & recreation structures: wooden-era playground equipment, splashpads, picnic shelters, fire lookout towers, and pools with lifeguard chairs.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="AvioWeave Parks">
+<meta property="og:description" content="Procedural three.js park & recreation structures: wooden-era playground equipment, splashpads, picnic shelters, fire lookout towers, and pools with lifeguard chairs.">
+<meta property="og:url" content="https://avioweave.github.io/parks/">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="AvioWeave Parks">
+<meta name="twitter:description" content="Procedural three.js park & recreation structures: wooden-era playground equipment, splashpads, picnic shelters, fire lookout towers, and pools with lifeguard chairs.">
+<link rel="stylesheet" href="demo.css">
+<script type="importmap">{ "imports": { "three": "./vendor/three.module.min.js", "three/addons/": "./vendor/addons/" } }</script>
+    <link rel="icon" type="image/svg+xml" href="./icon.svg">
+    <link rel="icon" type="image/x-icon" href="./favicon.ico">
+</head>
+<body>
+<header>
+  <h1>AvioWeave Parks <small>demo</small></h1>
+  <p class="lede">Five v1 park prop types: wooden-era playground equipment, splashpad, picnic shelter, fire
+    lookout tower, pool with lifeguard chair. Drag to orbit, right-drag to pan, scroll to zoom.
+    <a href="https://github.com/avioweave/parks#readme">How to use it</a></p>
+</header>
+<main>
+  <figure class="view" id="view">
+    <canvas id="scene" tabindex="0" aria-label="3D view of the generated park prop"></canvas>
+    <p class="nogl" hidden>This browser can't draw 3D (no WebGL 2), so the prop can't be shown.</p>
+    <output id="stats" class="stats"></output>
+  </figure>
+  <aside class="side">
+    <fieldset class="grp">
+      <legend>View</legend>
+      <label>Scene <select id="viewSel">
+        <option value="single">One prop</option>
+        <option value="catalog">All five types together</option>
+      </select></label>
+    </fieldset>
+    <fieldset class="grp" id="grp-prop">
+      <legend>Prop</legend>
+      <label>Type <select id="type"></select></label>
+      <label>Seed <input type="number" id="seed" value="7" min="0" step="1"> <button type="button" id="randomize">Randomize</button></label>
+    </fieldset>
+    <pre id="specOut" class="spec" aria-live="polite"></pre>
+  </aside>
+</main>
+<script type="module" src="demo.js"></script>
+</body>
+</html>

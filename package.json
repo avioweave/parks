@@ -1,0 +1,30 @@
+{
+  "name": "@lewismoten/avioweave-parks",
+  "version": "0.1.0",
+  "description": "AvioWeave Parks: procedural three.js park & recreation structures -- wooden-era playground equipment, splashpads, picnic shelters, fire lookout towers, and pools with lifeguard chairs. Part of the AvioWeave family.",
+  "type": "module",
+  "main": "src/index.js",
+  "exports": {
+    ".": "./src/index.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "src/",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "test:browser": "node test/browser-demo.mjs"
+  },
+  "peerDependencies": {
+    "three": ">=0.160.0"
+  },
+  "devDependencies": {
+    "three": "^0.170.0"
+  },
+  "keywords": ["avioweave", "three", "threejs", "procedural", "parks", "playground", "splashpad", "pool", "lookout-tower", "flight-simulator"],
+  "author": "Lewis Moten",
+  "license": "MIT",
+  "repository": { "type": "git", "url": "https://github.com/avioweave/parks.git" }
+}
