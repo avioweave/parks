@@ -21,11 +21,33 @@
     "three": ">=0.160.0"
   },
   "devDependencies": {
+    "playwright": "^1.66.1",
     "three": "^0.170.0"
   },
-  "keywords": ["avioweave", "three", "threejs", "procedural", "parks", "playground", "splashpad", "pool", "lookout-tower", "basketball", "tennis", "skatepark", "campsite", "flight-simulator"],
+  "keywords": [
+    "avioweave",
+    "three",
+    "threejs",
+    "procedural",
+    "parks",
+    "playground",
+    "splashpad",
+    "pool",
+    "lookout-tower",
+    "basketball",
+    "tennis",
+    "skatepark",
+    "campsite",
+    "flight-simulator"
+  ],
   "author": "Lewis Moten",
   "license": "MIT",
-  "repository": { "type": "git", "url": "git+https://github.com/avioweave/parks.git" },
-  "homepage": "https://avioweave.github.io/parks/"
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/avioweave/parks.git"
+  },
+  "homepage": "https://avioweave.github.io/parks/",
+  "dependencies": {
+    "playwright": "^1.66.1"
+  }
 }
