@@ -47,12 +47,66 @@
    }
   },
   {
-   "name": "catalog",
-   "file": "docs/screenshots/catalog.png",
+   "name": "type-basketball_court",
+   "file": "docs/screenshots/type-basketball_court.png",
+   "colors": 56,
+   "info": {
+    "triangles": 924,
+    "calls": 31
+   }
+  },
+  {
+   "name": "type-tennis_court",
+   "file": "docs/screenshots/type-tennis_court.png",
+   "colors": 125,
+   "info": {
+    "triangles": 1084,
+    "calls": 116
+   }
+  },
+  {
+   "name": "type-skate_park",
+   "file": "docs/screenshots/type-skate_park.png",
+   "colors": 49,
+   "info": {
+    "triangles": 264,
+    "calls": 35
+   }
+  },
+  {
+   "name": "type-campsite",
+   "file": "docs/screenshots/type-campsite.png",
+   "colors": 64,
+   "info": {
+    "triangles": 420,
+    "calls": 51
+   }
+  },
+  {
+   "name": "type-bench_grill",
+   "file": "docs/screenshots/type-bench_grill.png",
    "colors": 84,
    "info": {
-    "triangles": 3692,
-    "calls": 301
+    "triangles": 380,
+    "calls": 41
+   }
+  },
+  {
+   "name": "type-scenic_overlook",
+   "file": "docs/screenshots/type-scenic_overlook.png",
+   "colors": 127,
+   "info": {
+    "triangles": 948,
+    "calls": 91
+   }
+  },
+  {
+   "name": "catalog",
+   "file": "docs/screenshots/catalog.png",
+   "colors": 69,
+   "info": {
+    "triangles": 7712,
+    "calls": 444
    }
   },
   {
@@ -99,6 +153,60 @@
     "triangles": 1028,
     "calls": 111
    }
+  },
+  {
+   "name": "seedvar-basketball_court",
+   "file": "docs/screenshots/seedvar-basketball_court.png",
+   "colors": 52,
+   "info": {
+    "triangles": 924,
+    "calls": 31
+   }
+  },
+  {
+   "name": "seedvar-tennis_court",
+   "file": "docs/screenshots/seedvar-tennis_court.png",
+   "colors": 125,
+   "info": {
+    "triangles": 1756,
+    "calls": 116
+   }
+  },
+  {
+   "name": "seedvar-skate_park",
+   "file": "docs/screenshots/seedvar-skate_park.png",
+   "colors": 45,
+   "info": {
+    "triangles": 240,
+    "calls": 31
+   }
+  },
+  {
+   "name": "seedvar-campsite",
+   "file": "docs/screenshots/seedvar-campsite.png",
+   "colors": 64,
+   "info": {
+    "triangles": 420,
+    "calls": 51
+   }
+  },
+  {
+   "name": "seedvar-bench_grill",
+   "file": "docs/screenshots/seedvar-bench_grill.png",
+   "colors": 85,
+   "info": {
+    "triangles": 380,
+    "calls": 41
+   }
+  },
+  {
+   "name": "seedvar-scenic_overlook",
+   "file": "docs/screenshots/seedvar-scenic_overlook.png",
+   "colors": 125,
+   "info": {
+    "triangles": 948,
+    "calls": 91
+   }
   }
  ],
  "checks": [
@@ -123,6 +231,30 @@
    "ok": true
   },
   {
+   "name": "type-basketball_court",
+   "ok": true
+  },
+  {
+   "name": "type-tennis_court",
+   "ok": true
+  },
+  {
+   "name": "type-skate_park",
+   "ok": true
+  },
+  {
+   "name": "type-campsite",
+   "ok": true
+  },
+  {
+   "name": "type-bench_grill",
+   "ok": true
+  },
+  {
+   "name": "type-scenic_overlook",
+   "ok": true
+  },
+  {
    "name": "catalog",
    "ok": true
   },
@@ -144,6 +276,30 @@
   },
   {
    "name": "seedvar-pool",
+   "ok": true
+  },
+  {
+   "name": "seedvar-basketball_court",
+   "ok": true
+  },
+  {
+   "name": "seedvar-tennis_court",
+   "ok": true
+  },
+  {
+   "name": "seedvar-skate_park",
+   "ok": true
+  },
+  {
+   "name": "seedvar-campsite",
+   "ok": true
+  },
+  {
+   "name": "seedvar-bench_grill",
+   "ok": true
+  },
+  {
+   "name": "seedvar-scenic_overlook",
    "ok": true
   }
  ],

@@ -19,6 +19,11 @@ export const SAFETY_SURFACE = 0xb55239; // rubberized mulch / poured-in-place sa
 export const LIFEGUARD_RED = 0xc23b3b;
 export const ROOF_BROWN = 0x5c4330;
 export const ROOF_GREEN = 0x3f6b4a;
+export const COURT_BLUE = 0x1b4f72; // painted sport-court surface (basketball)
+export const COURT_GREEN = 0x1e6b3c; // painted sport-court surface (basketball/tennis "in" zone)
+export const COURT_RED = 0x9a3b2e; // tennis court surround/"out" zone
+export const STEEL_DARK = 0x2b2f33; // dark powder-coated steel (bear boxes, grills)
+export const CHARCOAL_BLACK = 0x1c1c1c; // grill firebox/lid finish
 
 export function makeMaterials(rng, tones) {
   const idx = Math.floor(rng() * tones.length) % tones.length;

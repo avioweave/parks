@@ -7,9 +7,16 @@ import { buildSplashpad } from './splashpad.js';
 import { buildPicnicShelter } from './shelter.js';
 import { buildFireLookoutTower } from './tower.js';
 import { buildPool } from './pool.js';
+import { buildBasketballCourt } from './basketball.js';
+import { buildTennisCourt } from './tennis.js';
+import { buildSkatePark } from './skatepark.js';
+import { buildCampsite } from './campsite.js';
+import { buildBenchGrill } from './benchgrill.js';
+import { buildScenicOverlook } from './overlook.js';
 
 const BUILDERS = {
   buildPlaygroundWood, buildSplashpad, buildPicnicShelter, buildFireLookoutTower, buildPool,
+  buildBasketballCourt, buildTennisCourt, buildSkatePark, buildCampsite, buildBenchGrill, buildScenicOverlook,
 };
 
 export function resolveSpec(input = {}) {

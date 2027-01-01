@@ -10,8 +10,8 @@ test('version matches package.json', () => {
   assert.equal(VERSION, pkg.version);
 });
 
-test('catalog has exactly the five v1 types, each with a builder and a label', () => {
-  assert.equal(TYPE_KEYS.length, 5);
+test('catalog has exactly the eleven v1/v1.1 types, each with a builder and a label', () => {
+  assert.equal(TYPE_KEYS.length, 11);
   for (const t of TYPE_KEYS) {
     assert.ok(CATALOG[t].label, `${t} has a label`);
     assert.ok(CATALOG[t].builder, `${t} has a builder`);
@@ -52,7 +52,10 @@ test('different seeds produce different geometry (variation actually happens)', 
 });
 
 test('triangle budgets stay sane for discrete, non-batched park props', () => {
-  const budget = { playground_wood: 3000, splashpad: 1500, picnic_shelter: 1500, fire_lookout_tower: 3000, pool: 3000 };
+  const budget = {
+    playground_wood: 3000, splashpad: 1500, picnic_shelter: 1500, fire_lookout_tower: 3000, pool: 3000,
+    basketball_court: 2000, tennis_court: 2500, skate_park: 1500, campsite: 2000, bench_grill: 2000, scenic_overlook: 2000,
+  };
   for (const type of TYPE_KEYS) {
     const stats = propStats(generateProp({ type, seed: 3 }));
     assert.ok(stats.triangles <= budget[type], `${type}: ${stats.triangles} tris <= ${budget[type]}`);
@@ -66,6 +69,12 @@ test('normalizeType resolves real-world aliases', () => {
   assert.equal(normalizeType('pavilion'), 'picnic_shelter');
   assert.equal(normalizeType('fire tower'), 'fire_lookout_tower');
   assert.equal(normalizeType('swimming pool'), 'pool');
+  assert.equal(normalizeType('hoop'), 'basketball_court');
+  assert.equal(normalizeType('tennis'), 'tennis_court');
+  assert.equal(normalizeType('skatepark'), 'skate_park');
+  assert.equal(normalizeType('campground'), 'campsite');
+  assert.equal(normalizeType('bbq'), 'bench_grill');
+  assert.equal(normalizeType('vista'), 'scenic_overlook');
   assert.equal(normalizeType('bogus-type'), null);
 });
 

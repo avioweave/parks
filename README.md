@@ -48,13 +48,34 @@ structure types:**
 5. **Pool with lifeguard equipment** (`pool`) — in-ground rectangular pool with coping, deck, perimeter
    safety fence, and a raised lifeguard chair.
 
-Everything else under "What's in scope" below (camping/cabins, trails and A.T. waymarking, courts and
-fields, pedestrian bridges, gate houses, benches, etc.) is real, intentional future scope for this
-repo — it is documented so nothing gets guessed at or dropped, but it isn't built yet. Picking it up
-is a straightforward repeat of this same pattern (a builder file per type, a catalog entry, tests,
-a demo view) rather than a redesign.
+## Scope v1.1 (six more real park/rec facility types)
 
-**Live demo:** https://avioweave.github.io/parks/ — one prop at a time, or all five side by side.
+Same pattern as v1 -- a builder file per type, a catalog entry, tests, and the demo view picks it
+up automatically (the demo iterates the catalog, it isn't hardcoded to five). These six cover more
+of Lewis's courts/skate-park/camping/bench/overlook wishlist:
+
+6. **Basketball court with hoop** (`basketball_court`) — half-court painted slab (key, free-throw
+   circle, baseline/sideline stripes) with a pole-mounted backboard, rim, and net at the baseline.
+7. **Tennis court** (`tennis_court`) — hard-court surface with the standard baseline/sideline/
+   service-box line layout (proportioned to a real doubles court, scaled to the footprint), a center
+   net on two posts, and a perimeter chain-link fence.
+8. **Skate park** (`skate_park`) — concrete plaza with two facing quarter-pipe ramps, a raised grind
+   rail, and a low manual/fun box.
+9. **Campsite** (`campsite`) — developed-campground site kit: gravel tent pad, a stone-ringed steel
+   fire ring, a picnic table, and a bear-proof food storage box on legs.
+10. **Park bench / grill combo** (`bench_grill`) — slatted wood-and-steel park bench paired with a
+    pedestal charcoal grill on its own concrete pad.
+11. **Scenic overlook platform** (`scenic_overlook`) — raised timber-decked viewing platform on posts
+    with guardrail on three sides, a lower viewing rail on the open side, and a two-post interpretive
+    sign.
+
+Everything else under "What's in scope" below (camping cabins, trails and A.T. waymarking, pedestrian
+bridges, gate houses, the botanical conservatory, soccer/baseball fields, pickleball courts,
+benches/fountains as standalone types, etc.) is real, intentional future scope for this repo — it is
+documented so nothing gets guessed at or dropped, but it isn't built yet. Picking it up is a
+straightforward repeat of this same pattern rather than a redesign.
+
+**Live demo:** https://avioweave.github.io/parks/ — one prop at a time, or all eleven side by side.
 
 ## Using the library
 
@@ -68,7 +89,9 @@ const stats = propStats(group); // { triangles, finite, size, min, max }
 `generateProp({ type, size, seed })` is deterministic: the same `type` + `size` + `seed` always
 produces byte-identical geometry. `type` accepts the catalog keys above or common aliases
 (`normalizeType('fantasyland')` → `'playground_wood'`, `normalizeType('pavilion')` → `'picnic_shelter'`,
-etc. — see `src/catalog.js`).
+`normalizeType('hoop')` → `'basketball_court'`, `normalizeType('campground')` → `'campsite'`,
+`normalizeType('bbq')` → `'bench_grill'`, `normalizeType('vista')` → `'scenic_overlook'`, etc. — see
+`src/catalog.js`).
 
 ### Development
 ```
@@ -80,7 +103,8 @@ npm run test:browser  # headless Playwright screenshots + console-error check of
 ## What's in scope (full Vision, not all built yet -- see "Scope v1" above)
 
 ### Camping & campground infrastructure
-- Campsites, cabins, campground road loops, fire rings, bear boxes
+- Campsites (`campsite` — fire ring, picnic table, bear box — built); cabins, campground road loops
+  remain future scope
 - Gates and **gate houses** — park entrance control points, distinct from Railroad's grade-crossing gates
 
 ### Trails & waymarking
@@ -106,12 +130,16 @@ npm run test:browser  # headless Playwright screenshots + console-error check of
   surfacing), separate from the standard and wooden eras above
 
 ### Standard park amenities
-- Picnic tables and picnic shelters, BBQ grills, splash pads, drinking fountains, benches
-- Gate houses (see Camping above), fire watch / lookout towers, scenic overlook structures (platforms,
-  railings, interpretive signage mounts)
+- Picnic tables and picnic shelters, BBQ grills, splash pads, drinking fountains, benches — a combined
+  park bench / grill (`bench_grill`) is built; picnic shelters/tables, splashpads are built; standalone
+  drinking fountains remain future scope.
+- Gate houses (see Camping above), fire watch / lookout towers (built), scenic overlook structures
+  (`scenic_overlook` — platform, railings, and an interpretive sign mount — built).
 
 ### Courts & fields
-- Tennis courts, pickleball courts, skate parks, soccer fields, baseball fields/diamonds
+- Tennis courts (`tennis_court`) and basketball courts with hoops (`basketball_court`) are built.
+  Pickleball courts, skate parks are built (`skate_park`); soccer fields and baseball fields/diamonds
+  remain future scope.
 
 ### Pools & water recreation on land
 - Pools, pool decking/fencing, and lifeguard equipment (lifeguard stands/chairs, rescue equipment
